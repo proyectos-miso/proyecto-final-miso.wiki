@@ -13,10 +13,11 @@ Solventa es una propuesta de aseguradora digital basada en servicios en la nube,
 - [Tablero del proyecto](https://github.com/users/oscarsaraza/projects/4)
 - [Video VoiceThread ](https://voicethread.com/myvoice/thread/33814433)
 
-## Semana 2 — Arquitectura ágil
-
+## Semana 2
 - [Hoja de trabajo: objetivos, restricciones y requisitos de calidad](https://drive.google.com/file/d/1rRXAQlXes5_dYDDZe661B2-vhpkAijLq/view?usp=sharing)
-- [Documento de alcance y EDT](https://drive.google.com/file/d/135LJztnGYbqV-cY8zuPZtFBybC7ExXa9/view?usp=sharing)
+- [Documento de alcance y EDT](https://drive.google.com/file/d/1Wtxc6Yn7yhq76nh5bLB7jvk3SaKsIV4e/view?usp=sharing)
+- [EDT individual](https://drive.google.com/file/d/1tSnZPiFLpQP2UBv69albXE-IBd07XxOr/view?usp=sharing)
+- [Visión inicial de arquitectura](https://drive.google.com/file/d/1ONYy5Crp4Uh_GhZ9qSltW89gTij5Hc_A/view?usp=sharing)
 - Estrategia de pruebas — Pendiente
 - Entrega general de la Semana 2 — Pendiente
 
