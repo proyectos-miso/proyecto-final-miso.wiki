@@ -25,7 +25,7 @@ Solventa es una propuesta de aseguradora digital basada en servicios en la nube,
 
 - [Hoja de trabajo de arquitectura, patrones y experimentos](https://drive.google.com/file/d/1_9RGO_pfYtlpyDGhgXNCA5rKOZ6ywqBB/view?usp=sharing)
 - [Estrategia de pruebas consolidada](https://drive.google.com/file/d/1d9zMYSotjQ6WeCsHtRyVz_zOvX_yDn85/view?usp=sharing)
-- [Plan de trabajo y tablero actualizado](https://drive.google.com/file/d/102kvaomkQNsWdeJmGlZxecP4hKWebuZF/view?usp=sharing)
+- [Plan de trabajo y tablero actualizado](https://drive.google.com/file/d/1k7GCJZVgD8oiDa3Z1vH626CDK-PjEE-Z/view?usp=sharing)
 - [Historias de usuario y de arquitectura](https://github.com/oscarsaraza/proyecto-final-miso/issues)
 - [Tablero del proyecto](https://github.com/users/oscarsaraza/projects/4)
 - [Video de evidencias](ENLACE_VIDEO)
