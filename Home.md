@@ -21,11 +21,19 @@ Solventa es una propuesta de aseguradora digital basada en servicios en la nube,
 - Estrategia de pruebas — Pendiente
 - Entrega general de la Semana 2 — Pendiente
 
+### Semana 4
+
+- [Hoja de trabajo de arquitectura, patrones y experimentos](https://drive.google.com/file/d/1_9RGO_pfYtlpyDGhgXNCA5rKOZ6ywqBB/view?usp=sharing)
+- [Estrategia de pruebas consolidada](https://drive.google.com/file/d/1d9zMYSotjQ6WeCsHtRyVz_zOvX_yDn85/view?usp=sharing)
+- [Plan de trabajo y tablero actualizado](https://drive.google.com/file/d/102kvaomkQNsWdeJmGlZxecP4hKWebuZF/view?usp=sharing)
+- [Historias de usuario y de arquitectura](https://github.com/oscarsaraza/proyecto-final-miso/issues)
+- [Tablero del proyecto](https://github.com/users/oscarsaraza/projects/4)
+- [Video de evidencias](ENLACE_VIDEO)
+
 ## Integrantes
 
 | Integrante | Rol principal | Rol secundario |
 |---|---|---|
-| Keneth Bravo | Gerente del proyecto / Arquitecto de software | Backend |
-| Oscar Saraza | Líder DevOps e Infraestructura | Backend |
-| David Gutiérrez | Líder Backend y Datos | QA / Performance |
-| Juan Camilo Peña | Líder de Clientes (web y móvil) | UX / Design Thinking |
+| Oscar Saraza | Gerente del proyecto / Líder DevOps e Infraestructura | Backend y coordinación de entregas |
+| David Gutiérrez | Arquitecto de software / Líder Backend y Datos | QA y Performance |
+| Juan Camilo Peña | Líder de Clientes Web y Móvil | UX, experimentación y evidencias |
