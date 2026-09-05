@@ -18,8 +18,8 @@ Solventa es una propuesta de aseguradora digital basada en servicios en la nube,
 - [Documento de alcance y EDT](https://drive.google.com/file/d/1N3ugvvZqLk_HVfFZoZtU32LQcPyMAPy2/view?usp=sharing)
 - [EDT individual](https://drive.google.com/file/d/1tSnZPiFLpQP2UBv69albXE-IBd07XxOr/view?usp=sharing)
 - [Visión inicial de arquitectura](https://drive.google.com/file/d/1vHn7MTjDz8_27V1aknsD8IpMnrYCS_fk/view?usp=sharing)
-- Estrategia de pruebas — Pendiente
-- Entrega general de la Semana 2 — Pendiente
+- [Estrategia de pruebas](https://drive.google.com/file/d/1L1dyhytO6r-iFTJ3ix1bY0r9fKUwnLMI/view?usp=sharing)
+- [Entrega general de la Semana 2](https://drive.google.com/file/d/1nXOGW9fZu2cJsWH2W11T9BZKhdihI7BI/view?usp=sharing)
 
 ### Semana 4
 
