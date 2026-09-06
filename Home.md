@@ -13,7 +13,8 @@ Solventa es una propuesta de aseguradora digital basada en servicios en la nube,
 - [Tablero del proyecto](https://github.com/users/oscarsaraza/projects/4)
 - [Video VoiceThread ](https://voicethread.com/myvoice/thread/33814433)
 
-## Semana 2
+### Semana 2
+
 - [Hoja de trabajo: objetivos, restricciones y requisitos de calidad](https://drive.google.com/file/d/1Pb9NDRYb3a3CxADDN5QJL8f18b_1x4L8/view?usp=sharing)
 - [Documento de alcance y EDT](https://drive.google.com/file/d/1N3ugvvZqLk_HVfFZoZtU32LQcPyMAPy2/view?usp=sharing)
 - [EDT individual](https://drive.google.com/file/d/1tSnZPiFLpQP2UBv69albXE-IBd07XxOr/view?usp=sharing)
@@ -30,10 +31,19 @@ Solventa es una propuesta de aseguradora digital basada en servicios en la nube,
 - [Tablero del proyecto](https://github.com/users/oscarsaraza/projects/4)
 - [Video de evidencias](https://voicethread.com/myvoice/thread/34185681/195338597)
 
+### Semana 5
+
+- [Arquitectura, patrones y experimentos](https://drive.google.com/file/d/1kp5kdDYplhUjihccByWudsFRVrAZ1KK0/view?usp=sharing)
+- [Estrategia de pruebas](https://drive.google.com/file/d/1mq4JcgVcqtrTF5ZTUEsdRIRUjXvckRXb/view?usp=sharing)
+- [Plan de trabajo](https://drive.google.com/file/d/1f6q9rxtzTqUmh1j9bNtm3SdPtWGteYU-/view?usp=sharing)
+- [Historias de usuario y de arquitectura](https://github.com/oscarsaraza/proyecto-final-miso/issues)
+- [Tablero del proyecto](https://github.com/users/oscarsaraza/projects/4)
+- [Video de evidencias](https://voicethread.com/myvoice/thread/34222373)
+
 ## Integrantes
 
-| Integrante | Rol principal | Rol secundario |
-|---|---|---|
-| Oscar Saraza | Gerente del proyecto / Líder DevOps e Infraestructura | Backend y coordinación de entregas |
-| David Gutiérrez | Arquitecto de software / Líder Backend y Datos | QA y Performance |
-| Juan Camilo Peña | Líder de Clientes Web y Móvil | UX, experimentación y evidencias |
+| Integrante       | Rol principal                                         | Rol secundario                     |
+| ---------------- | ----------------------------------------------------- | ---------------------------------- |
+| Oscar Saraza     | Gerente del proyecto / Líder DevOps e Infraestructura | Backend y coordinación de entregas |
+| David Gutiérrez  | Arquitecto de software / Líder Backend y Datos        | QA y Performance                   |
+| Juan Camilo Peña | Líder de Clientes Web y Móvil                         | UX, experimentación y evidencias   |
