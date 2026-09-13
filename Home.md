@@ -42,9 +42,13 @@ Solventa es una propuesta de aseguradora digital basada en servicios en la nube,
 
 ### Semana 6
 
-- [Experimentos](https://github.com/oscarsaraza/proyecto-final-miso/tree/main/experiments)
-- [Criterios de interpretación](https://github.com/oscarsaraza/proyecto-final-miso/blob/main/experiments/CRITERIOS.md)
-- [Prototipo web y móvil](https://github.com/oscarsaraza/proyecto-final-miso/tree/main/docs)
+- [Avance de experimentos](https://drive.google.com/file/d/1JsHUh91WQYMbn6H1izT2wWygYUspUqz_/view?usp=sharing)
+  - [Repositorio](https://github.com/oscarsaraza/proyecto-final-miso/tree/main/experiments)
+  - [Criterios de interpretación](https://github.com/oscarsaraza/proyecto-final-miso/blob/main/experiments/CRITERIOS.md)
+- [Avance prototipo web y móvil](https://prototipo-proyecto-final.vercel.app)
+  - [Repositorio](https://github.com/oscarsaraza/proyecto-final-miso/tree/main/docs)
+- [Informe de ajustes de arquitectura](https://drive.google.com/file/d/1PGTSteWTiiIaFnDa5oERYxy5oxWnG8P5/view?usp=sharing)
+- [Plan de trabajo](https://drive.google.com/file/d/1YS8FjYfMKUeeLx8EILsjhnS2fTBgW-dy/view?usp=sharing)
 - [Historias de usuario y de arquitectura](https://github.com/oscarsaraza/proyecto-final-miso/issues)
 - [Tablero del proyecto](https://github.com/users/oscarsaraza/projects/4)
 
