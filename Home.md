@@ -42,15 +42,16 @@ Solventa es una propuesta de aseguradora digital basada en servicios en la nube,
 
 ### Semana 6
 
-- [Avance de experimentos](https://drive.google.com/file/d/1JsHUh91WQYMbn6H1izT2wWygYUspUqz_/view?usp=sharing)
+- [Avance de experimentos](https://drive.google.com/file/d/1eENgfMHQv7epAQ5Mag8XnghbmBB20CLh/view?usp=sharing)
   - [Repositorio](https://github.com/oscarsaraza/proyecto-final-miso/tree/main/experiments)
   - [Criterios de interpretación](https://github.com/oscarsaraza/proyecto-final-miso/blob/main/experiments/CRITERIOS.md)
   - [Video ejecución de experimento e1](https://drive.google.com/file/d/1mUe5JPGY9fZE_hpZl76WpTncByLjz5Fj/view?usp=sharing)
   - [Video ejecución de experimento e3](https://drive.google.com/file/d/1NmV144hMI7Ag0RrYMwLsOrmS7wmvaQrI/view?usp=sharing)
-- [Avance prototipo web y móvil](https://prototipo-proyecto-final.vercel.app)
+- [Avance prototipo web y móvil](https://drive.google.com/file/d/1ZQmeh2A5I0plCqDtpV6CATZSFx8OG5fU/view?usp=sharing)
+  - [Enlace prototipo](https://prototipo-proyecto-final.vercel.app)
   - [Repositorio](https://github.com/oscarsaraza/proyecto-final-miso/tree/main/docs)
-- [Informe de ajustes de arquitectura](https://drive.google.com/file/d/1PGTSteWTiiIaFnDa5oERYxy5oxWnG8P5/view?usp=sharing)
-- [Plan de trabajo](https://drive.google.com/file/d/1YS8FjYfMKUeeLx8EILsjhnS2fTBgW-dy/view?usp=sharing)
+- [Informe de ajustes de arquitectura](https://drive.google.com/file/d/1WhvGL687ArwKQANQbDuR2wGr1Ah8m7KU/view?usp=sharing)
+- [Plan de trabajo](https://drive.google.com/file/d/1TRcld6AMCgR5wmjTzzyHChHGiByaUAmt/view?usp=sharing)
 - [Historias de usuario y de arquitectura](https://github.com/oscarsaraza/proyecto-final-miso/issues)
 - [Tablero del proyecto](https://github.com/users/oscarsaraza/projects/4)
 - [Video en Voicethread](https://voicethread.com/myvoice/thread/34255610)
