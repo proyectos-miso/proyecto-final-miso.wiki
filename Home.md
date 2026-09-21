@@ -56,6 +56,19 @@ Solventa es una propuesta de aseguradora digital basada en servicios en la nube,
 - [Tablero del proyecto](https://github.com/users/oscarsaraza/projects/4)
 - [Video en Voicethread](https://voicethread.com/myvoice/thread/34255610)
 
+### Semana 7
+
+- Versión final del prototipo
+  - [Versión web](https://solventa-web.vercel.app/)
+  - [Versión móvil](https://solventa-movil.vercel.app/)
+- Resultados finales de experimentación
+  - [Reporte de ejecución](https://drive.google.com/file/d/1_iQ_c5LcEZLqfVhw3z9G0wnIlFjwulG4/view?usp=sharing), [Video](https://drive.google.com/file/d/1_P1y7-SCNSbUK-2kvn0rmoSt_6voZOl7/view?usp=sharing), [Archivos de evidencias](https://drive.google.com/file/d/1cCgpix7nYsqbGKbK9IXvKJrM2mbpNpvX/view?usp=sharing)
+  - [Análisis de resultados](https://drive.google.com/file/d/1O1K3MJZ-STAS2GINRiNqWOw2qZf8j4fp/view?usp=sharing)
+- [Informe de ajustes de arquitectura](https://drive.google.com/file/d/1WhvGL687ArwKQANQbDuR2wGr1Ah8m7KU/view?usp=sharing)
+- [Versión inicial del plan de trabajo Proyecto Final 2](https://drive.google.com/file/d/1byWfT6NqRvVpvxQj8DGBR_hqmg2Ttmfs/view?usp=sharing)
+- [Tablero del proyecto](https://github.com/users/oscarsaraza/projects/4)
+- [Video en Voicethread](https://voicethread.com/myvoice/edit/34411713)
+
 ## Integrantes
 
 | Integrante       | Rol principal                                         | Rol secundario                     |
