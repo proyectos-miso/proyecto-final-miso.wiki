@@ -20,7 +20,7 @@ Flujo de trabajo y estrategia de versionamiento del equipo: [GitFlow](GitFlow)
 - **Velocity chart:** https://github.com/users/oscarsaraza/projects/5/insights/4
 - **Value chart:** https://github.com/users/oscarsaraza/projects/5/insights/3
 - **Tablero del proyecto:** https://github.com/users/oscarsaraza/projects/5
-- **Video con evidencias:** _pendiente_
+- **Video con evidencias:** https://voicethread.com/myvoice/thread/34544283
 
 ## Proyecto Final 1
 
