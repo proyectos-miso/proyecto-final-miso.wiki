@@ -6,6 +6,8 @@ Solventa es una propuesta de aseguradora digital basada en servicios en la nube,
 
 ## Proyecto Final 2
 
+Flujo de trabajo y estrategia de versionamiento del equipo: [GitFlow](GitFlow)
+
 ### Sprint 1 · Semana 1
 
 - **Parametrización de integración continua / despliegue continuo:** parte del trabajo de esta semana, aparte de la implementación de historias de usuario, consistió en la configuración de los flujos de trabajo de CI/CD. El siguiente enlace permite evidenciar la configuración y la ejecución satisfactoria del despliegue automatizado de la rama "main" a AWS: https://github.com/oscarsaraza/proyecto-final-miso/actions/workflows/deploy.yml. Este otro enlace corresponde al despliegue en producción: https://d2sggiztlzw8ab.cloudfront.net
