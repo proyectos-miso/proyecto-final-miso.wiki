@@ -1,5 +1,3 @@
-# GitFlow
-
 [← Volver al inicio](Home)
 
 ## Decisión

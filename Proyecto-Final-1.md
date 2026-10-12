@@ -1,5 +1,3 @@
-# Proyecto Final 1 · Entregables
-
 [← Volver al inicio](Home)
 
 ### Semana 1
