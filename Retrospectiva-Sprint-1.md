@@ -1,4 +1,4 @@
-[← Volver al inicio](Home)
+[← Volver al inicio](Home) · [Descargar en PDF](https://raw.githubusercontent.com/wiki/oscarsaraza/proyecto-final-miso/entregas/Retrospectiva-Sprint1.pdf)
 
 **Equipo 7**  
 **Sprint 1:** 5 al 18 de octubre de 2026  
