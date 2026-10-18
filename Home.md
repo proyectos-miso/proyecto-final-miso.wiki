@@ -8,9 +8,32 @@ Solventa es una propuesta de aseguradora digital basada en servicios en la nube,
 
 Flujo de trabajo y estrategia de versionamiento del equipo: [GitFlow](GitFlow)
 
-### Sprint 1 · Cierre
+### Sprint 1 · Semana 2 (cierre del sprint)
 
-- **Retrospectiva:** [Retrospectiva del Sprint 1](Retrospectiva-Sprint-1) · [PDF](https://raw.githubusercontent.com/wiki/oscarsaraza/proyecto-final-miso/entregas/Retrospectiva-Sprint1.pdf)
+- **Commits / pull requests:** los cambios del Sprint 1 se integraron a la rama "dev" mediante pull requests; los commits pueden apreciarse en el siguiente enlace: https://github.com/oscarsaraza/proyecto-final-miso/commits/dev/
+- **Flujo de trabajo y estrategia de versionamiento:** la gráfica de red de git permite evidenciar la adopción de Gitflow: https://github.com/oscarsaraza/proyecto-final-miso/network. Las decisiones, el diagrama y las reglas del flujo están documentados en la wiki: https://github.com/oscarsaraza/proyecto-final-miso/wiki/GitFlow
+- **Ejecución de pruebas:** evidencia de la ejecución de las pruebas automatizadas con cada commit cargado al repositorio: https://github.com/oscarsaraza/proyecto-final-miso/actions/workflows/ci.yml
+- **Peer review (opcional):** los pull requests son revisados y aprobados por otro integrante del grupo antes de integrarse: https://github.com/oscarsaraza/proyecto-final-miso/pulls?q=is%3Apr+is%3Amerged+review%3Aapproved
+- **Burndown chart:** trabajo pendiente del Sprint 1 (puntos de historia) frente a los días del sprint. Gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/1. Captura al cierre del Sprint 1 (18 de octubre de 2026):
+- **Velocity chart:** puntos de historia planeados frente a terminados por sprint. Gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/4.
+- **Value chart:** valor de negocio entregado por las historias terminadas. Gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/3.
+- **Release burndown chart:** puntos de historia pendientes del proyecto al inicio de cada sprint. Gráfica en vivo: _pendiente_.
+- **Code coverage chart:** porcentaje de líneas de código cubiertas por las pruebas automatizadas. Gráfica en vivo: _pendiente_.
+- **Retrospectiva:** qué salió bien, qué no salió bien y cómo mejorar en el Sprint 2, consolidado por el equipo: https://github.com/oscarsaraza/proyecto-final-miso/wiki/Retrospectiva-Sprint-1. Versión en PDF: https://raw.githubusercontent.com/wiki/oscarsaraza/proyecto-final-miso/entregas/Retrospectiva-Sprint1.pdf
+- **Historias de usuario detalladas del Sprint 2:** cada historia incluye sus criterios de aceptación en formato Gherkin, los requisitos no funcionales asociados, su mockup en el prototipo y su descomposición en tareas. Listado completo: https://github.com/oscarsaraza/proyecto-final-miso/issues?q=is%3Aissue%20milestone%3A%22Sprint%202%22%20label%3Ahistoria-usuario
+  - HU-WEB-07: https://github.com/oscarsaraza/proyecto-final-miso/issues/61
+  - HU-WEB-08: https://github.com/oscarsaraza/proyecto-final-miso/issues/62
+  - HU-WEB-09: https://github.com/oscarsaraza/proyecto-final-miso/issues/63
+  - HU-WEB-10: https://github.com/oscarsaraza/proyecto-final-miso/issues/64
+  - HU-WEB-11: https://github.com/oscarsaraza/proyecto-final-miso/issues/65
+  - HU-WEB-14: https://github.com/oscarsaraza/proyecto-final-miso/issues/113
+  - HU-WEB-16: https://github.com/oscarsaraza/proyecto-final-miso/issues/114
+  - HU-MOV-04: https://github.com/oscarsaraza/proyecto-final-miso/issues/70
+  - HU-MOV-05: https://github.com/oscarsaraza/proyecto-final-miso/issues/71
+  - HU-MOV-06: https://github.com/oscarsaraza/proyecto-final-miso/issues/72
+  - HU-MOV-07: https://github.com/oscarsaraza/proyecto-final-miso/issues/73
+- **Tablero del proyecto:** https://github.com/users/oscarsaraza/projects/5
+- **Video con evidencias incluida la funcionalidad:** _pendiente_
 
 ### Sprint 1 · Semana 1
 
