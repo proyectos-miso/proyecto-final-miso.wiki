@@ -15,10 +15,29 @@ Flujo de trabajo y estrategia de versionamiento del equipo: [GitFlow](GitFlow)
 - **Ejecución de pruebas:** evidencia de la ejecución de las pruebas automatizadas con cada commit cargado al repositorio: https://github.com/oscarsaraza/proyecto-final-miso/actions/workflows/ci.yml
 - **Peer review (opcional):** los pull requests son revisados y aprobados por otro integrante del grupo antes de integrarse: https://github.com/oscarsaraza/proyecto-final-miso/pulls?q=is%3Apr+is%3Amerged+review%3Aapproved
 - **Burndown chart:** trabajo pendiente del Sprint 1 (puntos de historia) frente a los días del sprint. Gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/1. Captura al cierre del Sprint 1 (18 de octubre de 2026):
-- **Velocity chart:** puntos de historia planeados frente a terminados por sprint. Gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/4.
-- **Value chart:** valor de negocio entregado por las historias terminadas. Gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/3.
-- **Release burndown chart:** puntos de historia pendientes del proyecto al inicio de cada sprint. Gráfica en vivo: _pendiente_.
-- **Code coverage chart:** porcentaje de líneas de código cubiertas por las pruebas automatizadas. Gráfica en vivo: _pendiente_.
+
+  ![Burndown chart del Sprint 1](https://raw.githubusercontent.com/wiki/oscarsaraza/proyecto-final-miso/entregas/sprint1/burndown-sprint1.png)
+
+- **Velocity chart:** puntos de historia planeados frente a terminados por sprint. Gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/4. Captura al cierre del Sprint 1:
+
+  ![Velocity chart del Sprint 1](https://raw.githubusercontent.com/wiki/oscarsaraza/proyecto-final-miso/entregas/sprint1/velocity-sprint1.png)
+
+- **Value chart:** valor de negocio entregado por las historias terminadas. Gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/3. Captura al cierre del Sprint 1:
+
+  ![Value chart del Sprint 1](https://raw.githubusercontent.com/wiki/oscarsaraza/proyecto-final-miso/entregas/sprint1/value-sprint1.png)
+
+- **Release burndown chart:** puntos de historia pendientes del proyecto al cierre de cada sprint (63 puntos en 28 historias), planeado frente a real:
+
+  ![Release burndown chart](https://raw.githubusercontent.com/wiki/oscarsaraza/proyecto-final-miso/entregas/sprint1/release-burndown-sprint1.png)
+
+- **Code coverage chart:** porcentaje de líneas de código cubiertas por las pruebas automatizadas de backend, web y móvil, analizado en SonarCloud con cada ejecución del CI. Proyecto en SonarCloud: https://sonarcloud.io/project/overview?id=proyectos-miso_proyecto-final-miso&branch=dev. Resumen de cobertura y calidad al cierre del Sprint 1:
+
+  ![Resumen de cobertura en SonarCloud](https://raw.githubusercontent.com/wiki/oscarsaraza/proyecto-final-miso/entregas/sprint1/coverage-resumen-sprint1.png)
+
+  Evolución de la cobertura en el tiempo:
+
+  ![Gráfica de cobertura en SonarCloud](https://raw.githubusercontent.com/wiki/oscarsaraza/proyecto-final-miso/entregas/sprint1/coverage-grafica-sprint1.png)
+
 - **Retrospectiva:** qué salió bien, qué no salió bien y cómo mejorar en el Sprint 2, consolidado por el equipo: https://github.com/oscarsaraza/proyecto-final-miso/wiki/Retrospectiva-Sprint-1. Versión en PDF: https://raw.githubusercontent.com/wiki/oscarsaraza/proyecto-final-miso/entregas/Retrospectiva-Sprint1.pdf
 - **Historias de usuario detalladas del Sprint 2:** cada historia incluye sus criterios de aceptación en formato Gherkin, los requisitos no funcionales asociados, su mockup en el prototipo y su descomposición en tareas. Listado completo: https://github.com/oscarsaraza/proyecto-final-miso/issues?q=is%3Aissue%20milestone%3A%22Sprint%202%22%20label%3Ahistoria-usuario
   - HU-WEB-07: https://github.com/oscarsaraza/proyecto-final-miso/issues/61
