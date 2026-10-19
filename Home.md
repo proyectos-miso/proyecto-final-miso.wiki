@@ -40,17 +40,17 @@ Flujo de trabajo y estrategia de versionamiento del equipo: [GitFlow](GitFlow)
 
 - **Retrospectiva:** qué salió bien, qué no salió bien y cómo mejorar en el Sprint 2, consolidado por el equipo: https://github.com/oscarsaraza/proyecto-final-miso/wiki/Retrospectiva-Sprint-1. Versión en PDF: https://raw.githubusercontent.com/wiki/oscarsaraza/proyecto-final-miso/entregas/Retrospectiva-Sprint1.pdf
 - **Historias de usuario detalladas del Sprint 2:** cada historia incluye sus criterios de aceptación en formato Gherkin, los requisitos no funcionales asociados, su mockup en el prototipo y su descomposición en tareas. Listado completo: https://github.com/oscarsaraza/proyecto-final-miso/issues?q=is%3Aissue%20milestone%3A%22Sprint%202%22%20label%3Ahistoria-usuario
-  - HU-WEB-07: https://github.com/oscarsaraza/proyecto-final-miso/issues/61
-  - HU-WEB-08: https://github.com/oscarsaraza/proyecto-final-miso/issues/62
-  - HU-WEB-09: https://github.com/oscarsaraza/proyecto-final-miso/issues/63
-  - HU-WEB-10: https://github.com/oscarsaraza/proyecto-final-miso/issues/64
-  - HU-WEB-11: https://github.com/oscarsaraza/proyecto-final-miso/issues/65
-  - HU-WEB-14: https://github.com/oscarsaraza/proyecto-final-miso/issues/113
-  - HU-WEB-16: https://github.com/oscarsaraza/proyecto-final-miso/issues/114
-  - HU-MOV-04: https://github.com/oscarsaraza/proyecto-final-miso/issues/70
-  - HU-MOV-05: https://github.com/oscarsaraza/proyecto-final-miso/issues/71
-  - HU-MOV-06: https://github.com/oscarsaraza/proyecto-final-miso/issues/72
-  - HU-MOV-07: https://github.com/oscarsaraza/proyecto-final-miso/issues/73
+  - HU-WEB-07: https://github.com/proyectos-miso/proyecto-final-miso/issues/61
+  - HU-WEB-08: https://github.com/proyectos-miso/proyecto-final-miso/issues/62
+  - HU-WEB-09: https://github.com/proyectos-miso/proyecto-final-miso/issues/63
+  - HU-WEB-10: https://github.com/proyectos-miso/proyecto-final-miso/issues/64
+  - HU-WEB-11: https://github.com/proyectos-miso/proyecto-final-miso/issues/65
+  - HU-WEB-14: https://github.com/proyectos-miso/proyecto-final-miso/issues/113
+  - HU-WEB-16: https://github.com/proyectos-miso/proyecto-final-miso/issues/114
+  - HU-MOV-04: https://github.com/proyectos-miso/proyecto-final-miso/issues/70
+  - HU-MOV-05: https://github.com/proyectos-miso/proyecto-final-miso/issues/71
+  - HU-MOV-06: https://github.com/proyectos-miso/proyecto-final-miso/issues/72
+  - HU-MOV-07: https://github.com/proyectos-miso/proyecto-final-miso/issues/73
 - **Tablero del proyecto:** https://github.com/users/oscarsaraza/projects/5
 - **Video con evidencias incluida la funcionalidad:** https://voicethread.com/myvoice/thread/34571603/197587066
 
