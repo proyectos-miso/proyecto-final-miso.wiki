@@ -11,9 +11,10 @@ Flujo de trabajo y estrategia de versionamiento del equipo: [GitFlow](GitFlow)
 ### Sprint 1 · Semana 2 (cierre del sprint)
 
 - **Commits / pull requests:** los cambios del Sprint 1 se integraron a la rama "dev" mediante pull requests; los commits pueden apreciarse en el siguiente enlace: https://github.com/proyectos-miso/proyecto-final-miso/commits/dev/
-- **Flujo de trabajo y estrategia de versionamiento:** la gráfica de red de git permite evidenciar la adopción de Gitflow: https://github.com/proyectos-miso/proyecto-final-miso/network. Las decisiones, el diagrama y las reglas del flujo están documentados en la wiki: https://github.com/proyectos-miso/proyecto-final-miso/wiki/GitFlow
+- **Flujo de trabajo y estrategia de versionamiento:** la gráfica de red de git permite evidenciar la adopción de Gitflow: https://github.com/proyectos-miso/proyecto-final-miso/network. Las decisiones, el diagrama y las reglas del flujo están documentados en la wiki: https://github.com/proyectos-miso/proyecto-final-miso/wiki/GitFlow. Versión del cierre del Sprint 1, publicada como release `v0.2.0`: https://github.com/proyectos-miso/proyecto-final-miso/releases/tag/v0.2.0
 - **Ejecución de pruebas:** evidencia de la ejecución de las pruebas automatizadas con cada commit cargado al repositorio: https://github.com/proyectos-miso/proyecto-final-miso/actions/workflows/ci.yml
 - **Peer review (opcional):** los pull requests son revisados y aprobados por otro integrante del grupo antes de integrarse: https://github.com/proyectos-miso/proyecto-final-miso/pulls?q=is%3Apr+is%3Amerged+review%3Aapproved
+- **Revisión automática de código (opcional):** SonarCloud analiza la calidad y la cobertura del código en cada ejecución del CI, con el quality gate «Sonar way»: https://sonarcloud.io/project/overview?id=proyectos-miso_proyecto-final-miso&branch=dev
 - **Burndown chart:** trabajo pendiente del Sprint 1 (puntos de historia) frente a los días del sprint. Gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/1. Captura al cierre del Sprint 1 (18 de octubre de 2026):
 
   ![Burndown chart del Sprint 1](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/sprint1/burndown-sprint1.png)
