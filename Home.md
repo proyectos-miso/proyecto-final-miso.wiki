@@ -52,7 +52,7 @@ Flujo de trabajo y estrategia de versionamiento del equipo: [GitFlow](GitFlow)
   - HU-MOV-06: https://github.com/oscarsaraza/proyecto-final-miso/issues/72
   - HU-MOV-07: https://github.com/oscarsaraza/proyecto-final-miso/issues/73
 - **Tablero del proyecto:** https://github.com/users/oscarsaraza/projects/5
-- **Video con evidencias incluida la funcionalidad:** _pendiente_
+- **Video con evidencias incluida la funcionalidad:** https://voicethread.com/myvoice/thread/34571603/197587066
 
 ### Sprint 1 · Semana 1
 
