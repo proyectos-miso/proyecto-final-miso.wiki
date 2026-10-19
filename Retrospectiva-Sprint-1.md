@@ -1,4 +1,4 @@
-[← Volver al inicio](Home) · [Descargar en PDF](https://raw.githubusercontent.com/wiki/oscarsaraza/proyecto-final-miso/entregas/Retrospectiva-Sprint1.pdf)
+[← Volver al inicio](Home) · [Descargar en PDF](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/Retrospectiva-Sprint1.pdf)
 
 **Equipo 7**  
 **Sprint 1:** 5 al 18 de octubre de 2026  
@@ -31,7 +31,7 @@
 1. **Dependencias entre historias.** Varias historias web (HU-WEB-01 a HU-WEB-06) modificaban el mismo flujo del cotizador, lo que obligó a coordinar el orden de integración y a resolver ajustes entre ramas.
 2. **Estimaciones ajustadas.** Algunas historias requirieron más trabajo del previsto; por ejemplo, el acceso alternativo de la app móvil (HU-MOV-02) necesitó construir también el login del asegurado en el backend.
 3. **Preparación del entorno local.** Configurar el entorno de cada integrante (Android SDK, emulador con huella, dependencias de backend y web) tomó más tiempo del esperado al inicio del sprint.
-4. **Convenciones aplicadas a medias al comienzo.** Algunas ramas no siguieron la convención de nombres (`hu-web-13`, `devv/david`); se corrigió al documentar el flujo de trabajo y sus reglas en la wiki ([GitFlow](https://github.com/oscarsaraza/proyecto-final-miso/wiki/GitFlow)).
+4. **Convenciones aplicadas a medias al comienzo.** Algunas ramas no siguieron la convención de nombres (`hu-web-13`, `devv/david`); se corrigió al documentar el flujo de trabajo y sus reglas en la wiki ([GitFlow](https://github.com/proyectos-miso/proyecto-final-miso/wiki/GitFlow)).
 
 ## ¿Cómo mejorar en el Sprint 2?
 

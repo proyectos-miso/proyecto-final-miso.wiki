@@ -10,36 +10,36 @@ Flujo de trabajo y estrategia de versionamiento del equipo: [GitFlow](GitFlow)
 
 ### Sprint 1 · Semana 2 (cierre del sprint)
 
-- **Commits / pull requests:** los cambios del Sprint 1 se integraron a la rama "dev" mediante pull requests; los commits pueden apreciarse en el siguiente enlace: https://github.com/oscarsaraza/proyecto-final-miso/commits/dev/
-- **Flujo de trabajo y estrategia de versionamiento:** la gráfica de red de git permite evidenciar la adopción de Gitflow: https://github.com/oscarsaraza/proyecto-final-miso/network. Las decisiones, el diagrama y las reglas del flujo están documentados en la wiki: https://github.com/oscarsaraza/proyecto-final-miso/wiki/GitFlow
-- **Ejecución de pruebas:** evidencia de la ejecución de las pruebas automatizadas con cada commit cargado al repositorio: https://github.com/oscarsaraza/proyecto-final-miso/actions/workflows/ci.yml
-- **Peer review (opcional):** los pull requests son revisados y aprobados por otro integrante del grupo antes de integrarse: https://github.com/oscarsaraza/proyecto-final-miso/pulls?q=is%3Apr+is%3Amerged+review%3Aapproved
+- **Commits / pull requests:** los cambios del Sprint 1 se integraron a la rama "dev" mediante pull requests; los commits pueden apreciarse en el siguiente enlace: https://github.com/proyectos-miso/proyecto-final-miso/commits/dev/
+- **Flujo de trabajo y estrategia de versionamiento:** la gráfica de red de git permite evidenciar la adopción de Gitflow: https://github.com/proyectos-miso/proyecto-final-miso/network. Las decisiones, el diagrama y las reglas del flujo están documentados en la wiki: https://github.com/proyectos-miso/proyecto-final-miso/wiki/GitFlow
+- **Ejecución de pruebas:** evidencia de la ejecución de las pruebas automatizadas con cada commit cargado al repositorio: https://github.com/proyectos-miso/proyecto-final-miso/actions/workflows/ci.yml
+- **Peer review (opcional):** los pull requests son revisados y aprobados por otro integrante del grupo antes de integrarse: https://github.com/proyectos-miso/proyecto-final-miso/pulls?q=is%3Apr+is%3Amerged+review%3Aapproved
 - **Burndown chart:** trabajo pendiente del Sprint 1 (puntos de historia) frente a los días del sprint. Gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/1. Captura al cierre del Sprint 1 (18 de octubre de 2026):
 
-  ![Burndown chart del Sprint 1](https://raw.githubusercontent.com/wiki/oscarsaraza/proyecto-final-miso/entregas/sprint1/burndown-sprint1.png)
+  ![Burndown chart del Sprint 1](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/sprint1/burndown-sprint1.png)
 
 - **Velocity chart:** puntos de historia planeados frente a terminados por sprint. Gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/4. Captura al cierre del Sprint 1:
 
-  ![Velocity chart del Sprint 1](https://raw.githubusercontent.com/wiki/oscarsaraza/proyecto-final-miso/entregas/sprint1/velocity-sprint1.png)
+  ![Velocity chart del Sprint 1](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/sprint1/velocity-sprint1.png)
 
 - **Value chart:** valor de negocio entregado por las historias terminadas. Gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/3. Captura al cierre del Sprint 1:
 
-  ![Value chart del Sprint 1](https://raw.githubusercontent.com/wiki/oscarsaraza/proyecto-final-miso/entregas/sprint1/value-sprint1.png)
+  ![Value chart del Sprint 1](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/sprint1/value-sprint1.png)
 
 - **Release burndown chart:** puntos de historia pendientes del proyecto al cierre de cada sprint (63 puntos en 28 historias), planeado frente a real:
 
-  ![Release burndown chart](https://raw.githubusercontent.com/wiki/oscarsaraza/proyecto-final-miso/entregas/sprint1/release-burndown-sprint1.png)
+  ![Release burndown chart](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/sprint1/release-burndown-sprint1.png)
 
 - **Code coverage chart:** porcentaje de líneas de código cubiertas por las pruebas automatizadas de backend, web y móvil, analizado en SonarCloud con cada ejecución del CI. Proyecto en SonarCloud: https://sonarcloud.io/project/overview?id=proyectos-miso_proyecto-final-miso&branch=dev. Resumen de cobertura y calidad al cierre del Sprint 1:
 
-  ![Resumen de cobertura en SonarCloud](https://raw.githubusercontent.com/wiki/oscarsaraza/proyecto-final-miso/entregas/sprint1/coverage-resumen-sprint1.png)
+  ![Resumen de cobertura en SonarCloud](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/sprint1/coverage-resumen-sprint1.png)
 
   Evolución de la cobertura en el tiempo:
 
-  ![Gráfica de cobertura en SonarCloud](https://raw.githubusercontent.com/wiki/oscarsaraza/proyecto-final-miso/entregas/sprint1/coverage-grafica-sprint1.png)
+  ![Gráfica de cobertura en SonarCloud](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/sprint1/coverage-grafica-sprint1.png)
 
-- **Retrospectiva:** qué salió bien, qué no salió bien y cómo mejorar en el Sprint 2, consolidado por el equipo: https://github.com/oscarsaraza/proyecto-final-miso/wiki/Retrospectiva-Sprint-1. Versión en PDF: https://raw.githubusercontent.com/wiki/oscarsaraza/proyecto-final-miso/entregas/Retrospectiva-Sprint1.pdf
-- **Historias de usuario detalladas del Sprint 2:** cada historia incluye sus criterios de aceptación en formato Gherkin, los requisitos no funcionales asociados, su mockup en el prototipo y su descomposición en tareas. Listado completo: https://github.com/oscarsaraza/proyecto-final-miso/issues?q=is%3Aissue%20milestone%3A%22Sprint%202%22%20label%3Ahistoria-usuario
+- **Retrospectiva:** qué salió bien, qué no salió bien y cómo mejorar en el Sprint 2, consolidado por el equipo: https://github.com/proyectos-miso/proyecto-final-miso/wiki/Retrospectiva-Sprint-1. Versión en PDF: https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/Retrospectiva-Sprint1.pdf
+- **Historias de usuario detalladas del Sprint 2:** cada historia incluye sus criterios de aceptación en formato Gherkin, los requisitos no funcionales asociados, su mockup en el prototipo y su descomposición en tareas. Listado completo: https://github.com/proyectos-miso/proyecto-final-miso/issues?q=is%3Aissue%20milestone%3A%22Sprint%202%22%20label%3Ahistoria-usuario
   - HU-WEB-07: https://github.com/proyectos-miso/proyecto-final-miso/issues/61
   - HU-WEB-08: https://github.com/proyectos-miso/proyecto-final-miso/issues/62
   - HU-WEB-09: https://github.com/proyectos-miso/proyecto-final-miso/issues/63
@@ -56,12 +56,12 @@ Flujo de trabajo y estrategia de versionamiento del equipo: [GitFlow](GitFlow)
 
 ### Sprint 1 · Semana 1
 
-- **Parametrización de integración continua / despliegue continuo:** parte del trabajo de esta semana, aparte de la implementación de historias de usuario, consistió en la configuración de los flujos de trabajo de CI/CD. El siguiente enlace permite evidenciar la configuración y la ejecución satisfactoria del despliegue automatizado de la rama "main" a AWS: https://github.com/oscarsaraza/proyecto-final-miso/actions/workflows/deploy.yml. Este otro enlace corresponde al despliegue en producción: https://d2sggiztlzw8ab.cloudfront.net
+- **Parametrización de integración continua / despliegue continuo:** parte del trabajo de esta semana, aparte de la implementación de historias de usuario, consistió en la configuración de los flujos de trabajo de CI/CD. El siguiente enlace permite evidenciar la configuración y la ejecución satisfactoria del despliegue automatizado de la rama "main" a AWS: https://github.com/proyectos-miso/proyecto-final-miso/actions/workflows/deploy.yml. Este otro enlace corresponde al despliegue en producción: https://d2sggiztlzw8ab.cloudfront.net
 - **Sprint Backlog y asignación por integrante:** el tablero del sprint actual muestra las historias de usuario asignadas para el sprint, su asignación a cada uno de los integrantes del grupo y su estado de ejecución: https://github.com/users/oscarsaraza/projects/5
-- **Commits / pull requests:** por tratarse de un avance parcial de la ejecución del Sprint 1, los cambios se han integrado a la rama "dev"; los commits pueden apreciarse en el siguiente enlace: https://github.com/oscarsaraza/proyecto-final-miso/commits/dev/
-- **Flujo de trabajo y estrategia de versionamiento:** la gráfica de red de git permite evidenciar la decisión del grupo de adoptar Gitflow: https://github.com/oscarsaraza/proyecto-final-miso/network. Las decisiones, el diagrama y las reglas del flujo están documentados en la wiki: https://github.com/oscarsaraza/proyecto-final-miso/wiki/GitFlow
-- **Ejecución de pruebas:** esta es la evidencia de la ejecución de las pruebas automatizadas de código con cada commit cargado al repositorio: https://github.com/oscarsaraza/proyecto-final-miso/actions/workflows/ci.yml
-- **Peer review (opcional):** los pull requests son revisados y aprobados por otro integrante del grupo antes de integrarse: https://github.com/oscarsaraza/proyecto-final-miso/pulls?q=is%3Apr+is%3Amerged+review%3Aapproved
+- **Commits / pull requests:** por tratarse de un avance parcial de la ejecución del Sprint 1, los cambios se han integrado a la rama "dev"; los commits pueden apreciarse en el siguiente enlace: https://github.com/proyectos-miso/proyecto-final-miso/commits/dev/
+- **Flujo de trabajo y estrategia de versionamiento:** la gráfica de red de git permite evidenciar la decisión del grupo de adoptar Gitflow: https://github.com/proyectos-miso/proyecto-final-miso/network. Las decisiones, el diagrama y las reglas del flujo están documentados en la wiki: https://github.com/proyectos-miso/proyecto-final-miso/wiki/GitFlow
+- **Ejecución de pruebas:** esta es la evidencia de la ejecución de las pruebas automatizadas de código con cada commit cargado al repositorio: https://github.com/proyectos-miso/proyecto-final-miso/actions/workflows/ci.yml
+- **Peer review (opcional):** los pull requests son revisados y aprobados por otro integrante del grupo antes de integrarse: https://github.com/proyectos-miso/proyecto-final-miso/pulls?q=is%3Apr+is%3Amerged+review%3Aapproved
 - **Burndown chart:** https://github.com/users/oscarsaraza/projects/5/insights/1
 - **Velocity chart:** https://github.com/users/oscarsaraza/projects/5/insights/4
 - **Value chart:** https://github.com/users/oscarsaraza/projects/5/insights/3

@@ -70,6 +70,6 @@ Ejemplos de ramas `feature`: `feature/HU-MOV-01-biometria`, `feature/HU-WEB-03-d
 
 ## Evidencias
 
-- Gráfica de red de ramas: https://github.com/oscarsaraza/proyecto-final-miso/network
-- Pull requests del proyecto: https://github.com/oscarsaraza/proyecto-final-miso/pulls?q=is%3Apr
-- Registro de cambios: https://github.com/oscarsaraza/proyecto-final-miso/blob/dev/CHANGELOG.md
+- Gráfica de red de ramas: https://github.com/proyectos-miso/proyecto-final-miso/network
+- Pull requests del proyecto: https://github.com/proyectos-miso/proyecto-final-miso/pulls?q=is%3Apr
+- Registro de cambios: https://github.com/proyectos-miso/proyecto-final-miso/blob/dev/CHANGELOG.md

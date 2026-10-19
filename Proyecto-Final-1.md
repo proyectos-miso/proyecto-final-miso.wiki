@@ -21,7 +21,7 @@
 - [Hoja de trabajo de arquitectura, patrones y experimentos](https://drive.google.com/file/d/1ju8XtF7JnP0tWfc1_sOkVZIZfx1lVomq/view?usp=sharing)
 - [Estrategia de pruebas consolidada](https://drive.google.com/file/d/1d9zMYSotjQ6WeCsHtRyVz_zOvX_yDn85/view?usp=sharing)
 - [Plan de trabajo y tablero actualizado](https://drive.google.com/file/d/1k7GCJZVgD8oiDa3Z1vH626CDK-PjEE-Z/view?usp=sharing)
-- [Historias de usuario y de arquitectura](https://github.com/oscarsaraza/proyecto-final-miso/issues)
+- [Historias de usuario y de arquitectura](https://github.com/proyectos-miso/proyecto-final-miso/issues)
 - [Tablero del proyecto](https://github.com/users/oscarsaraza/projects/4)
 - [Video de evidencias](https://voicethread.com/myvoice/thread/34185681/195338597)
 
@@ -30,23 +30,23 @@
 - [Arquitectura, patrones y experimentos](https://drive.google.com/file/d/1kp5kdDYplhUjihccByWudsFRVrAZ1KK0/view?usp=sharing)
 - [Estrategia de pruebas](https://drive.google.com/file/d/1mq4JcgVcqtrTF5ZTUEsdRIRUjXvckRXb/view?usp=sharing)
 - [Plan de trabajo](https://drive.google.com/file/d/1f6q9rxtzTqUmh1j9bNtm3SdPtWGteYU-/view?usp=sharing)
-- [Historias de usuario y de arquitectura](https://github.com/oscarsaraza/proyecto-final-miso/issues)
+- [Historias de usuario y de arquitectura](https://github.com/proyectos-miso/proyecto-final-miso/issues)
 - [Tablero del proyecto](https://github.com/users/oscarsaraza/projects/4)
 - [Video de evidencias](https://voicethread.com/myvoice/thread/34222373)
 
 ### Semana 6
 
 - [Avance de experimentos](https://drive.google.com/file/d/1eENgfMHQv7epAQ5Mag8XnghbmBB20CLh/view?usp=sharing)
-  - [Repositorio](https://github.com/oscarsaraza/proyecto-final-miso/tree/main/experiments)
-  - [Criterios de interpretación](https://github.com/oscarsaraza/proyecto-final-miso/blob/main/experiments/CRITERIOS.md)
+  - [Repositorio](https://github.com/proyectos-miso/proyecto-final-miso/tree/main/experiments)
+  - [Criterios de interpretación](https://github.com/proyectos-miso/proyecto-final-miso/blob/main/experiments/CRITERIOS.md)
   - [Video ejecución de experimento e1](https://drive.google.com/file/d/1mUe5JPGY9fZE_hpZl76WpTncByLjz5Fj/view?usp=sharing)
   - [Video ejecución de experimento e3](https://drive.google.com/file/d/1NmV144hMI7Ag0RrYMwLsOrmS7wmvaQrI/view?usp=sharing)
 - [Avance prototipo web y móvil](https://drive.google.com/file/d/1ZQmeh2A5I0plCqDtpV6CATZSFx8OG5fU/view?usp=sharing)
   - [Enlace prototipo](https://prototipo-proyecto-final.vercel.app)
-  - [Repositorio](https://github.com/oscarsaraza/proyecto-final-miso/tree/main/docs)
+  - [Repositorio](https://github.com/proyectos-miso/proyecto-final-miso/tree/main/docs)
 - [Informe de ajustes de arquitectura](https://drive.google.com/file/d/1WhvGL687ArwKQANQbDuR2wGr1Ah8m7KU/view?usp=sharing)
 - [Plan de trabajo](https://drive.google.com/file/d/1TRcld6AMCgR5wmjTzzyHChHGiByaUAmt/view?usp=sharing)
-- [Historias de usuario y de arquitectura](https://github.com/oscarsaraza/proyecto-final-miso/issues)
+- [Historias de usuario y de arquitectura](https://github.com/proyectos-miso/proyecto-final-miso/issues)
 - [Tablero del proyecto](https://github.com/users/oscarsaraza/projects/4)
 - [Video en Voicethread](https://voicethread.com/myvoice/thread/34255610)
 
