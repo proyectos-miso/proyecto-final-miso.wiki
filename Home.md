@@ -34,7 +34,9 @@ Proceso de integración y despliegue continuos: [Pipeline CI/CD](Pipeline-CI-CD)
 
   ![Quality gate en SonarCloud](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/semana3/sonarcloud-quality-gate.png)
 
-- **Burndown chart:** gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/1. _Pendiente: captura de la semana_
+- **Burndown chart:** gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/1. Captura:
+
+  ![Burndown chart](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/semana3/burndown-semana3.png)
 
 - **Velocity chart:** gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/4. Captura de la semana 3:
 
