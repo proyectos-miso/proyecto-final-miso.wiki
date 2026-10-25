@@ -8,6 +8,23 @@ Solventa es una propuesta de aseguradora digital basada en servicios en la nube,
 
 Flujo de trabajo y estrategia de versionamiento del equipo: [GitFlow](GitFlow)
 
+Proceso de integración y despliegue continuos: [Pipeline CI/CD](Pipeline-CI-CD)
+
+### Sprint 2 · Semana 1 (semana 3)
+
+- **Parametrización de integración continua / despliegue continuo:** el proceso completo, con las etapas, las condiciones para fusionar y desplegar y sus evidencias, está en la página [Pipeline CI/CD](Pipeline-CI-CD). Esta semana se agregó el resumen de pruebas en cada ejecución, la aprobación obligatoria antes de desplegar en AWS y una prueba de humo al final del despliegue: https://github.com/proyectos-miso/proyecto-final-miso/pull/215
+- **Sprint Backlog y asignación por integrante:** historias del Sprint 2 asignadas a cada integrante en el tablero: https://github.com/users/oscarsaraza/projects/5
+- **Commits / pull requests:** https://github.com/proyectos-miso/proyecto-final-miso/pulls?q=is%3Apr
+- **Flujo de trabajo y estrategia de versionamiento:** [GitFlow](GitFlow) y gráfica de red: https://github.com/proyectos-miso/proyecto-final-miso/network
+- **Ejecución de pruebas:** cada ejecución del CI publica el resumen de pruebas de backend, web y móvil con sus reportes JUnit. Ejemplo: https://github.com/proyectos-miso/proyecto-final-miso/actions/runs/40169009550
+- **Peer review (opcional):** https://github.com/proyectos-miso/proyecto-final-miso/pulls?q=is%3Apr+review%3Aapproved
+- **Revisión automática de código (opcional):** SonarCloud con el quality gate «Sonar way» en cada ejecución del CI: https://sonarcloud.io/project/overview?id=proyectos-miso_proyecto-final-miso&branch=dev
+- **Burndown chart:** gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/1. _Pendiente: captura de la semana_
+- **Velocity chart:** gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/4. _Pendiente: captura de la semana_
+- **Value chart:** gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/3. _Pendiente: captura de la semana_
+- **Tablero del proyecto:** https://github.com/users/oscarsaraza/projects/5
+- **Video con evidencias:** _pendiente_
+
 ### Sprint 1 · Semana 2 (cierre del sprint)
 
 - **Commits / pull requests:** los cambios del Sprint 1 se integraron a la rama "dev" mediante pull requests; los commits pueden apreciarse en el siguiente enlace: https://github.com/proyectos-miso/proyecto-final-miso/commits/dev/
