@@ -10,7 +10,7 @@ Flujo de trabajo y estrategia de versionamiento del equipo: [GitFlow](GitFlow)
 
 Proceso de integración y despliegue continuos: [Pipeline CI/CD](Pipeline-CI-CD)
 
-### Sprint 2 · Semana 1 (semana 3)
+### Sprint 2 · Semana 3
 
 - **Parametrización de integración continua / despliegue continuo:** el proceso completo, con las etapas, las condiciones para fusionar y desplegar y sus evidencias, está en la página [Pipeline CI/CD](Pipeline-CI-CD). Esta semana se agregó el resumen de pruebas en cada ejecución, la aprobación obligatoria antes de desplegar en AWS y una prueba de humo al final del despliegue: https://github.com/proyectos-miso/proyecto-final-miso/pull/215
 - **Sprint Backlog y asignación por integrante:** historias del Sprint 2 asignadas a cada integrante en el tablero: https://github.com/users/oscarsaraza/projects/5
