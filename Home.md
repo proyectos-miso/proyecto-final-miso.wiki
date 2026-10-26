@@ -14,6 +14,18 @@ Proceso de integración y despliegue continuos: [Pipeline CI/CD](Pipeline-CI-CD)
 
 - **Parametrización de integración continua / despliegue continuo:** el proceso completo, con las etapas, las condiciones para fusionar y desplegar y sus evidencias, está en la página [Pipeline CI/CD](Pipeline-CI-CD). Esta semana se agregó el resumen de pruebas en cada ejecución, la aprobación obligatoria antes de desplegar en AWS y una prueba de humo al final del despliegue: https://github.com/proyectos-miso/proyecto-final-miso/pull/215
 
+- **Ruleset configurado para las ramas main y dev**
+
+  ![Rulesets](https://github.com/user-attachments/assets/d4d5b056-2510-48cf-a49d-40a98f0b00cc)
+
+- **Solicitu de aprobación para despliegue a producción**
+
+  ![Rulesets](https://github.com/user-attachments/assets/d54e9012-423c-4cc1-9399-afba2b5eca6c)
+
+- **Ejecución de prueba de humo tras despliegue a producción**
+
+  ![](https://github.com/user-attachments/assets/d800ad26-5375-40e7-b78c-b841ed32799d)
+
 - **Sprint Backlog y asignación por integrante:** historias del Sprint 2 asignadas a cada integrante en el tablero: https://github.com/users/oscarsaraza/projects/5
 
   ![Tablero del Sprint 2](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/semana3/tablero-sprint2.png)
