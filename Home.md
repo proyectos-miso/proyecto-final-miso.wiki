@@ -67,7 +67,7 @@ Proceso de integración y despliegue continuos: [Pipeline CI/CD](Pipeline-CI-CD)
 
 - **Tablero del proyecto:** https://github.com/users/oscarsaraza/projects/5
 
-- **Video con evidencias:** _pendiente_
+- **Video con evidencias:** [https://voicethread.com/myvoice/thread/34624088/197779645](https://voicethread.com/myvoice/thread/34624088/197779645)
 
 ### Sprint 1 · Semana 2 (cierre del sprint)
 
