@@ -49,6 +49,16 @@ flowchart LR
 
 ## Despliegue controlado en AWS
 
-- **Aprobación del ambiente produccion:** _pendiente: captura del despliegue esperando la aprobación y del revisor que lo aprobó_
-- **Prueba de humo en producción:** _pendiente: captura de la tabla de resultados en el resumen de la ejecución_
-- **Ramas protegidas:** _pendiente: captura de las reglas de protección de `dev` y `main`_
+- **Aprobación del ambiente produccion:**
+
+  ![Aprobación del despliegue](https://github.com/user-attachments/assets/d54e9012-423c-4cc1-9399-afba2b5eca6c)
+
+- **Prueba de humo en producción:**
+
+  ![Prueba de humo](https://github.com/user-attachments/assets/d800ad26-5375-40e7-b78c-b841ed32799d)
+
+- **Ramas protegidas:**
+
+  ![Ruleset de dev y main](https://github.com/user-attachments/assets/d4d5b056-2510-48cf-a49d-40a98f0b00cc)
+
+- **Ejecución del 25 de octubre:** aprobación, despliegue y prueba de humo en verde: https://github.com/proyectos-miso/proyecto-final-miso/actions/runs/40255500344

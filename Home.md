@@ -40,13 +40,20 @@ Proceso de integración y despliegue continuos: [Pipeline CI/CD](Pipeline-CI-CD)
 
   ![Resumen de pruebas del CI](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/semana3/ci-resumen-pruebas.png)
 
+  Evidencias funcionales: casos de prueba ejecutados en el teléfono y en el portal, con su resultado, en el paquete de specs de cada historia:
+  - HU-MOV-04: https://github.com/proyectos-miso/proyecto-final-miso/blob/dev/specs/HU-MOV-04-polizas-sin-conexion/test-cases.md
+  - HU-MOV-05: https://github.com/proyectos-miso/proyecto-final-miso/blob/dev/specs/HU-MOV-05-copia-cifrada/test-cases.md
+  - HU-MOV-06: https://github.com/proyectos-miso/proyecto-final-miso/blob/dev/specs/HU-MOV-06-ultima-sincronizacion/test-cases.md
+  - HU-MOV-07: https://github.com/proyectos-miso/proyecto-final-miso/blob/feature/HU-MOV-07-sincronizacion-automatica/specs/HU-MOV-07-sincronizacion-automatica/test-cases.md
+  - HU-WEB-07: https://github.com/proyectos-miso/proyecto-final-miso/blob/dev/specs/HU-WEB-07-motivo-de-rechazo/test-cases.md
+
 - **Peer review (opcional):** https://github.com/proyectos-miso/proyecto-final-miso/pulls?q=is%3Apr+review%3Aapproved
 
 - **Revisión automática de código (opcional):** SonarCloud con el quality gate «Sonar way» en cada ejecución del CI: https://sonarcloud.io/project/overview?id=proyectos-miso_proyecto-final-miso&branch=dev
 
   ![Quality gate en SonarCloud](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/semana3/sonarcloud-quality-gate.png)
 
-- **Burndown chart:** historias abiertas del Sprint 2 (19 de octubre al 1 de noviembre). A la mitad del sprint las 11 historias siguen abiertas: 5 están en revisión en sus pull requests y la línea baja cuando se integran y se cierran. Gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/1. Captura:
+- **Burndown chart:** historias abiertas del Sprint 2 (19 de octubre al 1 de noviembre). Al cierre de la semana 3 las 11 historias siguen abiertas: 7 ya están integradas en `dev` y 1 en revisión; la línea baja cuando se cierran. Gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/1. Captura:
 
   ![Burndown chart](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/semana3/burndown-semana3.png)
 
