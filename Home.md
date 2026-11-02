@@ -18,7 +18,9 @@ Proceso de integración y despliegue continuos: [Pipeline CI/CD](Pipeline-CI-CD)
 
 - **Ejecución de pruebas:** cada ejecución del CI publica el resumen de pruebas de backend, web y móvil y guarda sus reportes JUnit; el despliegue a AWS termina con una prueba de humo en producción. Ejecuciones del CI: https://github.com/proyectos-miso/proyecto-final-miso/actions/workflows/ci.yml
 
-  Resumen de pruebas al cierre del Sprint 2: _pendiente, captura_
+  Resumen de pruebas al cierre del Sprint 2:
+
+<img width="1200" height="auto" alt="pruebas" src="https://github.com/user-attachments/assets/168862eb-5784-41e8-8534-7f6f9f681991" />
 
   Prueba de humo en producción: https://github.com/proyectos-miso/proyecto-final-miso/actions/runs/40255500344
 
@@ -26,17 +28,27 @@ Proceso de integración y despliegue continuos: [Pipeline CI/CD](Pipeline-CI-CD)
 
 - **Revisión automática de código (opcional):** SonarCloud con el quality gate «Sonar way» en cada ejecución del CI: https://sonarcloud.io/project/overview?id=proyectos-miso_proyecto-final-miso&branch=dev
 
-- **Burndown chart:** historias pendientes del Sprint 2 (19 de octubre al 1 de noviembre) frente a los días del sprint. Gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/1. Captura al cierre del Sprint 2: _pendiente, captura_
+- **Burndown chart:** Sprint 2 (19 de octubre al 1 de noviembre)
 
-- **Velocity chart:** puntos de historia planeados frente a terminados por sprint. Gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/4. Captura al cierre del Sprint 2: _pendiente, captura_
+<img width="1200" height="auto" alt="burn-down-sprint2" src="https://github.com/user-attachments/assets/672c63bf-4a24-4838-8739-b7c72cc4c5e4" />
 
-- **Value chart:** valor de negocio entregado por las historias terminadas. Gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/3. Captura al cierre del Sprint 2: _pendiente, captura_
+- **Velocity chart:** puntos de historia planeados frente a terminados por sprint. Gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/4. Captura al cierre del Sprint 2
 
-- **Release burndown chart:** puntos de historia pendientes del proyecto al cierre de cada sprint, planeado frente a real: _pendiente, gráfica_
+<img width="1200" height="auto" alt="velocidad" src="https://github.com/user-attachments/assets/c11917e6-0cb2-4927-b272-af9fe1d57843" />
+
+- **Value chart:** valor de negocio entregado por las historias terminadas. Gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/3. Captura al cierre del Sprint 2:
+
+<img width="1200" height="auto" alt="valor" src="https://github.com/user-attachments/assets/c088cae6-9d62-41a9-bebc-f1ba7832b4f8" />
+
+- **Release burndown chart:** 
+
+<img width="1200" height="auto" alt="release bd" src="https://github.com/user-attachments/assets/a1938a92-58fd-4b38-8097-79a46d452ac7" />
 
 - **Code coverage chart:** porcentaje de líneas cubiertas por las pruebas de backend, web y móvil, analizado en SonarCloud con cada ejecución del CI: https://sonarcloud.io/project/activity?id=proyectos-miso_proyecto-final-miso&branch=dev&graph=coverage
 
-  Resumen de cobertura al cierre del Sprint 2: _pendiente, captura_
+  Resumen de cobertura al cierre del Sprint 2:
+
+<img width="1200" height="auto" alt="cobertura" src="https://github.com/user-attachments/assets/fa60458c-f020-40dc-9796-45ab1cf3b21b" />
 
   Evolución de la cobertura en el tiempo: _pendiente, captura_
 
@@ -50,9 +62,11 @@ Proceso de integración y despliegue continuos: [Pipeline CI/CD](Pipeline-CI-CD)
   - HU-MOV-10: https://github.com/proyectos-miso/proyecto-final-miso/issues/76
   - HU-MOV-11: https://github.com/proyectos-miso/proyecto-final-miso/issues/77
 
-- **Tablero del proyecto:** Sprint 3 planeado y asignado por integrante: https://github.com/users/oscarsaraza/projects/5. Captura: _pendiente, captura_
+- **Tablero del proyecto:** Sprint 3 planeado y asignado por integrante: https://github.com/users/oscarsaraza/projects/5.
 
-- **Video con evidencias incluida la funcionalidad:** _(enlace)_
+<img width="1200" height="auto" alt="Tablero Sprint 3" src="https://github.com/user-attachments/assets/3fb43e3a-5ed5-47a6-a402-a9a06812fc68" />
+
+- **Video con evidencias incluida la funcionalidad:** [https://voicethread.com/myvoice/thread/34651484/197977761](https://voicethread.com/myvoice/thread/34651484/197977761)
 
 ### Sprint 2 · Semana 3
 
