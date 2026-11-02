@@ -50,9 +50,23 @@ Proceso de integración y despliegue continuos: [Pipeline CI/CD](Pipeline-CI-CD)
 
 <img width="1200" height="auto" alt="cobertura" src="https://github.com/user-attachments/assets/fa60458c-f020-40dc-9796-45ab1cf3b21b" />
 
-  Evolución de la cobertura en el tiempo: _pendiente, captura_
+- **Retrospectiva:** qué salió bien, qué no salió bien y cómo mejorar en el Sprint 3:
 
-- **Retrospectiva:** qué salió bien, qué no salió bien y cómo mejorar en el Sprint 3: _pendiente, reunión del equipo_
+1. Qué salió bien
+Cumplimiento transversal y valor de negocio: Se completaron e integraron exitosamente las historias de usuario en las tres capas: canal B2B/Quote Edge (HU-WEB-10, HU-WEB-11, HU-WEB-14 con OAuth2, cuota atómica e idempotencia SHA-256), portal de gestión (HU-WEB-07, HU-WEB-08, HU-WEB-09, HU-WEB-16 con carátulas en S3 y protección de PII) y la app móvil sin conexión (HU-MOV-04 a HU-MOV-07 con base cifrada SQLCipher/Room, biometría y sincronización en segundo plano con WorkManager).
+Consolidación del framework SDD y calidad continua: Adopción formal de Spec-Driven Development con gates de seguridad obligatorios, integración de SonarCloud y cobertura de pruebas automatizadas en CI para backend (Pytest), web (Vitest) y móvil (Kover).
+Control de costos en infraestructura: Implementación del pipeline de destrucción bajo demanda en Terraform para apagar recursos (ECS, ALB, RDS, NAT) y reducir costos fijos a $0 USD fuera de horario.
+Preparación anticipada del Sprint 3: Definición y entrega previa de los mockups visuales SVG (HU-MOV-08 a HU-MOV-11) para el módulo de radicación y seguimiento de siniestros.
+
+2. Qué no salió bien
+Concentración de fusiones al cierre del sprint: Múltiples ramas y PRs complejos (HU-WEB-08, HU-WEB-09, HU-MOV-07, HU-WEB-16) se cerraron e integraron de forma simultánea en las últimas jornadas, generando dependencias cruzadas entre ramas y alta carga de revisión en poco tiempo.
+Fricciones en infraestructura que requirieron hotfixes: Se presentaron incidentes al desplegar desde cero en Terraform (VPC Origin de CloudFront, balanceadores internos y persistencia del estado remoto en S3) que exigieron ramas de hotfix urgentes durante el sprint.
+Detección tardía de hallazgos de accesibilidad y maquetación: Ajustes de contraste (WCAG 2.2 AA), adaptación en pantallas de 320 px y sincronización del foco en TalkBack para Android se detectaron en etapas finales de revisión y no durante el desarrollo inicial.
+
+3. Cómo mejorar en el Sprint 3
+Integración continua más temprana y escalonada: Reducir el tamaño de los PRs y fusionar incrementos funcionales a dev a lo largo de las semanas, evitando cuellos de botella en los últimos días del ciclo.
+Shift-left en accesibilidad y calidad de código: Correr validaciones locales de accesibilidad (axe/TalkBack) y reglas de SonarCloud antes de solicitar la revisión de pares, evitando correcciones reactivas.
+Validación previa de infraestructura para siniestros: Probar los nuevos requerimientos de AWS (almacenamiento de evidencias y fotografías en S3) en ramas tempranas para que el despliegue de las historias de siniestro (HU-MOV-08 a HU-MOV-11) no sufra bloqueos de infraestructura.
 
 - **Historias de usuario detalladas del Sprint 3:** cada historia con sus criterios de aceptación en formato Gherkin, sus requisitos no funcionales, su mockup y sus tareas. Listado completo: https://github.com/proyectos-miso/proyecto-final-miso/issues?q=is%3Aissue%20milestone%3A%22Sprint%203%22%20label%3Ahistoria-usuario
   - HU-WEB-12: https://github.com/proyectos-miso/proyecto-final-miso/issues/66
