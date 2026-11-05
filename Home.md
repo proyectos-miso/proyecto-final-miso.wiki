@@ -14,7 +14,7 @@ Proceso de integración y despliegue continuos: [Pipeline CI/CD](Pipeline-CI-CD)
 
 - **Commits / pull requests:** las historias del Sprint 2 se integraron a `dev` mediante pull requests con revisión de otro integrante y el CI en verde, y pasaron a `main` con pull requests de `dev` a `main`. Pull requests: https://github.com/proyectos-miso/proyecto-final-miso/pulls?q=is%3Apr. Commits: https://github.com/proyectos-miso/proyecto-final-miso/commits/dev/
 
-- **Flujo de trabajo y estrategia de versionamiento:** [GitFlow](GitFlow) y gráfica de red: https://github.com/proyectos-miso/proyecto-final-miso/network. Proceso de integración y despliegue: [Pipeline CI/CD](Pipeline-CI-CD). Versión del cierre del Sprint 2: _pendiente, release_
+- **Flujo de trabajo y estrategia de versionamiento:** [GitFlow](GitFlow) y gráfica de red: https://github.com/proyectos-miso/proyecto-final-miso/network. Proceso de integración y despliegue: [Pipeline CI/CD](Pipeline-CI-CD). Versión del cierre del Sprint 2: [v0.3.0](https://github.com/proyectos-miso/proyecto-final-miso/releases/tag/v0.3.0)
 
 - **Ejecución de pruebas:** cada ejecución del CI publica el resumen de pruebas de backend, web y móvil y guarda sus reportes JUnit; el despliegue a AWS termina con una prueba de humo en producción. Ejecuciones del CI: https://github.com/proyectos-miso/proyecto-final-miso/actions/workflows/ci.yml
 
