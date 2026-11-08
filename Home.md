@@ -6,9 +6,65 @@ Solventa es una propuesta de aseguradora digital basada en servicios en la nube,
 
 ## Proyecto Final 2
 
-Flujo de trabajo y estrategia de versionamiento del equipo: [GitFlow](GitFlow)
+Flujo de trabajo y estrategia de versionamiento del equipo: [GitFlow](https://github.com/proyectos-miso/proyecto-final-miso/wiki/GitFlow)
 
-Proceso de integración y despliegue continuos: [Pipeline CI/CD](Pipeline-CI-CD)
+Proceso de integración y despliegue continuos: [Pipeline CI/CD](https://github.com/proyectos-miso/proyecto-final-miso/wiki/Pipeline-CI-CD)
+
+
+### Sprint 3 · Semana 5
+
+- **Parametrización de integración continua / despliegue continuo:** el proceso completo, con las etapas, las condiciones para fusionar y desplegar y sus evidencias, está en la página [Pipeline CI/CD](https://github.com/proyectos-miso/proyecto-final-miso/wiki/Pipeline-CI-CD). La infraestructura y los flujos continúan operando con la configuración establecida anteriormente: revisión obligatoria de PRs por al menos un integrante del grupo, análisis de SonarCloud, validación de políticas y gates SDD, aprobación manual obligatoria antes del despliegue a AWS y prueba de humo final.
+
+- **Sprint Backlog y asignación por integrante:** historias del Sprint 3 asignadas a cada integrante en el tablero: https://github.com/users/oscarsaraza/projects/5
+  - **HU-WEB-12** (Oscar): Rechazo claro por cuota contratada superada en Quote Edge con ventana de tiempo, cabecera `Retry-After` y telemetría `X-RateLimit-*`.
+  - **HU-WEB-15** (Juan Camilo): Expediente, dictamen, liquidación de siniestros contra amparos y pago proporcional a beneficiarios con integración a S3.
+  - **HU-MOV-08** (David): Captura de evidencia fotográfica del siniestro con ubicación precisa, hora certificada independiente y almacenamiento local cifrado.
+  - **HU-MOV-09** (David): Encolado y envío resiliente de reportes de siniestro sin conexión.
+  - **HU-MOV-10** (David): Radicado oficial y provisional por siniestro.
+  - **HU-MOV-11** (Juan Camilo): Consulta del estado y línea de tiempo del siniestro en la app móvil.
+
+<img width="1200" height="auto" alt="Tablero del Sprint 3" src="https://github.com/user-attachments/assets/16a618ab-b10a-4693-993d-df8d3b4466c5" />
+
+- **Commits / pull requests:** https://github.com/proyectos-miso/proyecto-final-miso/pulls?q=is%3Apr. Commits en `dev`: https://github.com/proyectos-miso/proyecto-final-miso/commits/dev/. 
+  Principales pull requests integrados y en revisión durante la semana:
+  - **PR #257 (Docs):** Pendientes de rutas críticas para historias del Sprint 3 (fusionado a `dev`).
+  - **PR #258 (Hotfix):** Endurecimiento de seguridad: solo el token de acceso abre la API y el TOTP sirve una sola vez (fusionado a `dev`).
+  - **PR #259 (Docs):** Cierre y evidencias de HU-WEB-16 (fusionado a `dev`).
+  - **PR #260 (Móvil):** HU-MOV-08 - Evidencia fotográfica del siniestro con ubicación y hora independiente (fusionado a `dev`).
+  - **PR #261 (Web / Backend / Infra):** HU-WEB-15 - Dictamen y liquidación de siniestros, integración S3 y pagos a beneficiarios (fusionado a `dev`).
+  - **PR #262 (Backend):** HU-WEB-12 - Rechazo claro al superar cuota contratada con ventana de tiempo y `Retry-After` (en revisión de pares con CI en verde).
+
+- **Flujo de trabajo y estrategia de versionamiento:** https://github.com/proyectos-miso/proyecto-final-miso/network
+
+- **Ejecución de pruebas:** cada ejecución del CI publica el resumen de pruebas de backend, web y móvil con sus reportes JUnit y de cobertura. Ejecuciones del CI: https://github.com/proyectos-miso/proyecto-final-miso/actions/workflows/ci.yml. 
+Ejemplo de ejecución exitosa en `dev`: https://github.com/proyectos-miso/proyecto-final-miso/actions/runs/42532125842
+  - **Backend:** 369 pruebas unitarias y de integración aprobadas (pytest, 99 % cobertura de líneas).
+  - **Web:** 144 pruebas unitarias aprobadas en 24 suites (Vitest).
+  - **Móvil:** 352 pruebas unitarias y de pantalla aprobadas (JUnit, Robolectric y Compose).
+
+<img width="1200" height="auto" alt="imagen" src="https://github.com/user-attachments/assets/dea23930-fb05-4f4c-9bb8-86901dafb282" />
+
+- **Peer review (opcional):** https://github.com/proyectos-miso/proyecto-final-miso/pulls?q=is%3Apr+review%3Aapproved
+
+- **Revisión automática de código (opcional):** SonarCloud con el quality gate «Sonar way» en cada ejecución del CI: https://sonarcloud.io/project/overview?id=proyectos-miso_proyecto-final-miso&branch=main.
+
+- **Burndown chart:** historias del Sprint 3 (2 de noviembre al 22 de noviembre). Al cierre de la semana 5, 2 de las historias principales (HU-MOV-08 y HU-WEB-15) ya están integradas en `dev`, 1 historia (HU-WEB-12) cuenta con implementación completa y PR abierto con CI en verde: https://github.com/users/oscarsaraza/projects/5/insights/7.
+
+<img width="1200" height="auto" alt="Burndown chart sprint 3 - semana 5" src="https://github.com/user-attachments/assets/554a03f3-6d68-4503-a958-571e5311d250" />
+
+- **Velocity chart:** puntos de historia planeados frente a terminados. Gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/4. Captura de la semana 5:
+
+  ![Velocity chart](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/semana5/velocity-semana5.png)
+
+- **Value chart:** valor de negocio entregado por las historias terminadas: https://github.com/users/oscarsaraza/projects/5/insights/3.
+
+<img width="1200" height="auto" alt="imagen" src="https://github.com/user-attachments/assets/d09fcd8a-4ee0-45b0-9a37-12cab260624c" />
+
+- **Tablero del proyecto:** https://github.com/users/oscarsaraza/projects/5
+
+
+
+
 
 ### Sprint 2 · Semana 4 (cierre del sprint)
 
