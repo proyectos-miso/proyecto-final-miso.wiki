@@ -62,9 +62,7 @@ Ejemplo de ejecución exitosa en `dev`: https://github.com/proyectos-miso/proyec
 
 - **Tablero del proyecto:** https://github.com/users/oscarsaraza/projects/5
 
-
-
-
+- **Video de presentación de avances:** https://voicethread.com/myvoice/thread/34676978/198156287
 
 ### Sprint 2 · Semana 4 (cierre del sprint)
 
