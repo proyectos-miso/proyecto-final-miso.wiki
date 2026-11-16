@@ -50,7 +50,7 @@ Proceso de integración y despliegue continuos: [Pipeline CI/CD](https://github.
 
 - **Tablero del proyecto:** https://github.com/users/oscarsaraza/projects/5
 
-- **Video de presentación de avances:** https://voicethread.com/myvoice/thread/
+- **Video de presentación de avances:** https://voicethread.com/myvoice/thread/34703236/198340875
 
 ### Sprint 3 · Semana 5
 
