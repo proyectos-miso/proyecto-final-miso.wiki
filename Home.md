@@ -10,6 +10,47 @@ Flujo de trabajo y estrategia de versionamiento del equipo: [GitFlow](https://gi
 
 Proceso de integración y despliegue continuos: [Pipeline CI/CD](https://github.com/proyectos-miso/proyecto-final-miso/wiki/Pipeline-CI-CD)
 
+### Sprint 3 · Semana 6
+
+- **Parametrización de integración continua / despliegue continuo:** el proceso completo, con las etapas, las condiciones para fusionar y desplegar y sus evidencias, está en la página [Pipeline CI/CD](https://github.com/proyectos-miso/proyecto-final-miso/wiki/Pipeline-CI-CD). 
+  - La infraestructura y los flujos continúan operando con la configuración establecida anteriormente: revisión obligatoria de PRs por al menos un integrante del grupo, análisis de SonarCloud, validación de políticas y gates SDD, aprobación manual obligatoria antes del despliegue a AWS, y prueba de humo final.
+
+- **Sprint Backlog y asignación por integrante:** historias del Sprint 3 asignadas a cada integrante en el tablero: https://github.com/users/oscarsaraza/projects/5. 
+  - En este punto la totalidad de las historias de usuario asignadas han sido implementadas e integradas a la rama de desarrollo "dev".
+
+- **Commits / pull requests:**
+  - Commits en `dev`: https://github.com/proyectos-miso/proyecto-final-miso/commits/dev/. 
+  - Pull requests: https://github.com/proyectos-miso/proyecto-final-miso/pulls?q=is%3Apr. 
+
+- **Flujo de trabajo y estrategia de versionamiento:** https://github.com/proyectos-miso/proyecto-final-miso/network
+
+- **Ejecución de pruebas:** cada ejecución del CI publica el resumen de pruebas de backend, web y móvil con sus reportes JUnit y de cobertura. 
+
+  - Ejecuciones del CI: https://github.com/proyectos-miso/proyecto-final-miso/actions/workflows/ci.yml. 
+  - Ejemplo de ejecución exitosa en `dev`: https://github.com/proyectos-miso/proyecto-final-miso/actions/runs/43737220503
+    - **Backend:** 471 pruebas unitarias y de integración aprobadas.
+    - **Web:** 160 pruebas aprobadas en 24 suites (Vitest).
+    - **Móvil:** 467 pruebas aprobadas (JUnit, Robolectric y Compose).
+
+- **Peer review (opcional):** https://github.com/proyectos-miso/proyecto-final-miso/pulls?q=is%3Apr+review%3Aapproved
+
+- **Revisión automática de código (opcional):** SonarCloud con el quality gate «Sonar way» en cada ejecución del CI: https://sonarcloud.io/project/overview?id=proyectos-miso_proyecto-final-miso&branch=main.
+
+- **Burndown chart:** historias del Sprint 3 (2 de noviembre al 22 de noviembre). Al cierre de la semana 6, la totalidad de las historias del sprint 2 han sido integradas en `dev`. Gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/7
+  - Captura de la semana 6:
+<img width="920" height="auto" alt="Burndown chart sprint 3 - semana 6" src="https://github.com/user-attachments/assets/45800cae-4841-4c20-b279-8102ff17180a" />
+
+- **Velocity chart:** puntos de historia planeados frente a terminados. Gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/4.
+  - Captura de la semana 6:
+<img width="920" height="auto" alt="Velocity chart" src="https://github.com/user-attachments/assets/5e9c522b-6f2c-414b-ae75-53fe3d352763" />
+
+- **Value chart:** valor de negocio entregado por las historias terminadas: https://github.com/users/oscarsaraza/projects/5/insights/3.
+  - Captura de la semana 6:
+<img width="920" height="auto" alt="Gráfica de métrica de entrega de valor" src="https://github.com/user-attachments/assets/8f01bda8-5bcc-4c66-a57e-2607f938371a" />
+
+- **Tablero del proyecto:** https://github.com/users/oscarsaraza/projects/5
+
+- **Video de presentación de avances:** https://voicethread.com/myvoice/thread/
 
 ### Sprint 3 · Semana 5
 
