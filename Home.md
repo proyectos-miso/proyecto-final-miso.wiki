@@ -10,6 +10,52 @@ Flujo de trabajo y estrategia de versionamiento del equipo: [GitFlow](https://gi
 
 Proceso de integración y despliegue continuos: [Pipeline CI/CD](https://github.com/proyectos-miso/proyecto-final-miso/wiki/Pipeline-CI-CD)
 
+Documentación del producto: [Documentación técnica](https://github.com/proyectos-miso/proyecto-final-miso/wiki/Documentacion-Tecnica) · [Instructivo de usuario](https://github.com/proyectos-miso/proyecto-final-miso/wiki/Instructivo-de-Usuario)
+
+### Sprint 3 · Semana 7 (cierre del sprint y entrega final)
+
+#### Evidencias de avance DevOps
+
+- **Commits / pull requests:** las historias del Sprint 3 se integraron a `dev` mediante pull requests con la revisión de otro integrante y el CI en verde, y pasaron a `main` con pull requests de `dev` a `main`. Pull requests: https://github.com/proyectos-miso/proyecto-final-miso/pulls?q=is%3Apr. Commits: https://github.com/proyectos-miso/proyecto-final-miso/commits/dev/
+
+- **Flujo de trabajo y estrategia de versionamiento:** [GitFlow](https://github.com/proyectos-miso/proyecto-final-miso/wiki/GitFlow) y gráfica de red: https://github.com/proyectos-miso/proyecto-final-miso/network. Proceso de integración y despliegue: [Pipeline CI/CD](https://github.com/proyectos-miso/proyecto-final-miso/wiki/Pipeline-CI-CD). Versión del cierre del Sprint 3: _pendiente, release_
+
+- **Ejecución de pruebas:** cada ejecución del CI publica el resumen de pruebas de backend, web y móvil y guarda sus reportes JUnit; el despliegue a AWS termina con una prueba de humo en producción. En la ejecución del 20 de noviembre en `dev` pasaron 793 pruebas del backend, 222 del portal web y 644 de la app, sin fallos: https://github.com/proyectos-miso/proyecto-final-miso/actions/runs/44810693834
+
+  Resumen de pruebas al cierre del Sprint 3: _pendiente, captura_
+
+- **Peer review (opcional):** https://github.com/proyectos-miso/proyecto-final-miso/pulls?q=is%3Apr+is%3Amerged+review%3Aapproved
+
+- **Revisión automática de código (opcional):** SonarCloud con el quality gate «Sonar way» en cada ejecución del CI: https://sonarcloud.io/project/overview?id=proyectos-miso_proyecto-final-miso
+
+#### Evidencias de cierre del sprint
+
+- **Burndown chart:** historias del Sprint 3 (2 al 22 de noviembre) frente a los días del sprint; las 6 historias quedaron terminadas. Gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/7. Captura al cierre: _pendiente, captura_
+
+- **Velocity chart:** puntos planeados frente a terminados por sprint: 24 en el Sprint 1, 25 en el Sprint 2 y 14 en el Sprint 3. Gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/4. Captura al cierre: _pendiente, captura_
+
+- **Value chart:** valor de negocio entregado por las historias terminadas: 40 en el Sprint 1, 36 en el Sprint 2 y 24 en el Sprint 3. Gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/3. Captura al cierre: _pendiente, captura_
+
+- **Release burndown chart:** puntos pendientes del proyecto al cierre de cada sprint, planeado frente a real. Las 28 historias (63 puntos) quedaron terminadas al cierre del Sprint 3:
+
+  ![Release burndown chart](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/sprint3/release-burndown-sprint3.png)
+
+- **Code coverage chart:** líneas por cubrir frente a líneas cubiertas por las pruebas de backend, web y móvil, analizadas en SonarCloud con cada integración a `main`: https://sonarcloud.io/project/activity?id=proyectos-miso_proyecto-final-miso&graph=coverage. Captura al cierre: _pendiente, captura_
+
+- **Retrospectiva:** qué salió bien, qué no salió bien y qué aprendimos en el Sprint 3 y en el proyecto: _pendiente, reunión del equipo_
+
+#### Documentación del producto final
+
+- **Documentación técnica del producto:** arquitectura del sistema, backend hexagonal por módulo, API por canal, modelo de datos, portal web, app Android, seguridad, infraestructura en AWS, integración y despliegue continuos, pruebas, ejecución en local, configuración y decisiones de arquitectura: [Documentación técnica](https://github.com/proyectos-miso/proyecto-final-miso/wiki/Documentacion-Tecnica)
+
+- **Instructivo de usuario:** cómo usar el producto según el perfil: asesor, analista de operaciones, analista de Solventa, asegurado en la app y socio por la API: [Instructivo de usuario](https://github.com/proyectos-miso/proyecto-final-miso/wiki/Instructivo-de-Usuario)
+
+#### Tablero y video
+
+- **Tablero del proyecto:** los tres sprints con sus historias, tareas y responsables: https://github.com/users/oscarsaraza/projects/5. Captura: _pendiente, captura_
+
+- **Video con evidencias incluida la funcionalidad:** _(enlace)_
+
 ### Sprint 3 · Semana 6
 
 - **Parametrización de integración continua / despliegue continuo:** el proceso completo, con las etapas, las condiciones para fusionar y desplegar y sus evidencias, está en la página [Pipeline CI/CD](https://github.com/proyectos-miso/proyecto-final-miso/wiki/Pipeline-CI-CD). 
