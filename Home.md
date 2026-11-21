@@ -22,7 +22,9 @@ Documentación del producto: [Documentación técnica](https://github.com/proyec
 
 - **Ejecución de pruebas:** cada ejecución del CI publica el resumen de pruebas de backend, web y móvil y guarda sus reportes JUnit; el despliegue a AWS termina con una prueba de humo en producción. En la ejecución del 20 de noviembre en `dev` pasaron 793 pruebas del backend, 222 del portal web y 644 de la app, sin fallos: https://github.com/proyectos-miso/proyecto-final-miso/actions/runs/44810693834
 
-  Resumen de pruebas al cierre del Sprint 3: _pendiente, captura_
+  Resumen de pruebas al cierre del Sprint 3:
+
+  ![Resumen de pruebas del CI](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/sprint3/pruebas-sprint3.png)
 
 - **Peer review (opcional):** https://github.com/proyectos-miso/proyecto-final-miso/pulls?q=is%3Apr+is%3Amerged+review%3Aapproved
 
@@ -30,17 +32,29 @@ Documentación del producto: [Documentación técnica](https://github.com/proyec
 
 #### Evidencias de cierre del sprint
 
-- **Burndown chart:** historias del Sprint 3 (2 al 22 de noviembre) frente a los días del sprint; las 6 historias quedaron terminadas. Gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/7. Captura al cierre: _pendiente, captura_
+- **Burndown chart:** historias del Sprint 3 (2 al 22 de noviembre) frente a los días del sprint; las 6 historias quedaron terminadas. Gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/7
 
-- **Velocity chart:** puntos planeados frente a terminados por sprint: 24 en el Sprint 1, 25 en el Sprint 2 y 14 en el Sprint 3. Gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/4. Captura al cierre: _pendiente, captura_
+  ![Burndown chart del Sprint 3](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/sprint3/burndown-sprint3.png)
 
-- **Value chart:** valor de negocio entregado por las historias terminadas: 40 en el Sprint 1, 36 en el Sprint 2 y 24 en el Sprint 3. Gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/3. Captura al cierre: _pendiente, captura_
+
+- **Velocity chart:** puntos planeados frente a terminados por sprint: 24 en el Sprint 1, 25 en el Sprint 2 y 14 en el Sprint 3. Gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/4
+
+  ![Velocity chart](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/sprint3/velocity-sprint3.png)
+
+
+- **Value chart:** valor de negocio entregado por las historias terminadas: 40 en el Sprint 1, 36 en el Sprint 2 y 24 en el Sprint 3. Gráfica en vivo: https://github.com/users/oscarsaraza/projects/5/insights/3
+
+  ![Value chart](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/sprint3/value-sprint3.png)
+
 
 - **Release burndown chart:** puntos pendientes del proyecto al cierre de cada sprint, planeado frente a real. Las 28 historias (63 puntos) quedaron terminadas al cierre del Sprint 3:
 
   ![Release burndown chart](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/sprint3/release-burndown-sprint3.png)
 
-- **Code coverage chart:** líneas por cubrir frente a líneas cubiertas por las pruebas de backend, web y móvil, analizadas en SonarCloud con cada integración a `main`: https://sonarcloud.io/project/activity?id=proyectos-miso_proyecto-final-miso&graph=coverage. Captura al cierre: _pendiente, captura_
+- **Code coverage chart:** líneas por cubrir frente a líneas cubiertas por las pruebas de backend, web y móvil, analizadas en SonarCloud con cada integración a `main`. Durante el proyecto el código creció de unas 4.500 a 15.030 líneas por cubrir y las líneas cubiertas crecieron al mismo ritmo: la cobertura quedó en 90,1 % el 20 de noviembre. Gráfica en vivo: https://sonarcloud.io/project/activity?id=proyectos-miso_proyecto-final-miso&graph=coverage
+
+  ![Code coverage chart](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/sprint3/cobertura-sprint3.png)
+
 
 - **Retrospectiva:** qué salió bien, qué no salió bien y qué aprendimos en el Sprint 3 y en el proyecto: _pendiente, reunión del equipo_
 
@@ -52,7 +66,10 @@ Documentación del producto: [Documentación técnica](https://github.com/proyec
 
 #### Tablero y video
 
-- **Tablero del proyecto:** los tres sprints con sus historias, tareas y responsables: https://github.com/users/oscarsaraza/projects/5. Captura: _pendiente, captura_
+- **Tablero del proyecto:** los tres sprints con sus historias, tareas y responsables: https://github.com/users/oscarsaraza/projects/5
+
+  ![Tablero del proyecto](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/sprint3/tablero-sprint3.png)
+
 
 - **Video con evidencias incluida la funcionalidad:** _(enlace)_
 
