@@ -10,7 +10,7 @@ Flujo de trabajo y estrategia de versionamiento del equipo: [GitFlow](https://gi
 
 Proceso de integración y despliegue continuos: [Pipeline CI/CD](https://github.com/proyectos-miso/proyecto-final-miso/wiki/Pipeline-CI-CD)
 
-Documentación del producto: [Documentación técnica](https://github.com/proyectos-miso/proyecto-final-miso/wiki/Documentacion-Tecnica) · [Instructivo de usuario](https://github.com/proyectos-miso/proyecto-final-miso/wiki/Instructivo-de-Usuario)
+Documentación del producto: [Documentación técnica](https://github.com/proyectos-miso/proyecto-final-miso/wiki/Documentacion-Tecnica) · [Manual de usuario](https://github.com/proyectos-miso/proyecto-final-miso/wiki/Manual-de-Usuario)
 
 ### Sprint 3 · Semana 7 (cierre del sprint y entrega final)
 
@@ -62,7 +62,7 @@ Documentación del producto: [Documentación técnica](https://github.com/proyec
 
 - **Documentación técnica del producto:** arquitectura del sistema, backend hexagonal por módulo, API por canal, modelo de datos, portal web, app Android, seguridad, infraestructura en AWS, integración y despliegue continuos, pruebas, ejecución en local, configuración y decisiones de arquitectura: [Documentación técnica](https://github.com/proyectos-miso/proyecto-final-miso/wiki/Documentacion-Tecnica)
 
-- **Instructivo de usuario:** cómo usar el producto según el perfil: asesor, analista de operaciones, analista de Solventa, asegurado en la app y socio por la API: [Instructivo de usuario](https://github.com/proyectos-miso/proyecto-final-miso/wiki/Instructivo-de-Usuario)
+- **Instructivo de usuario:** manual de usuario completo, con capturas del producto real, de todas las pantallas del portal web (asesor, analista de operaciones, analista de Solventa y analista de un socio) y de la app del asegurado, más la integración por API de los socios: [Manual de usuario](https://github.com/proyectos-miso/proyecto-final-miso/wiki/Manual-de-Usuario)
 
 #### Tablero y video
 
