@@ -56,7 +56,7 @@ Documentación del producto: [Documentación técnica](https://github.com/proyec
   ![Code coverage chart](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/sprint3/cobertura-sprint3.png)
 
 
-- **Retrospectiva:** qué salió bien, qué no salió bien y qué aprendimos en el Sprint 3 y en el proyecto: _pendiente, reunión del equipo_
+- **Retrospectiva:** resultado del sprint, seguimiento de lo acordado en el Sprint 2, qué salió bien, qué no salió bien y qué aprendimos: [Retrospectiva del Sprint 3](https://github.com/proyectos-miso/proyecto-final-miso/wiki/Retrospectiva-Sprint-3)
 
 #### Documentación del producto final
 
