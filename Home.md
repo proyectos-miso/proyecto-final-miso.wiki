@@ -18,7 +18,7 @@ Documentación del producto: [Documentación técnica](https://github.com/proyec
 
 - **Commits / pull requests:** las historias del Sprint 3 se integraron a `dev` mediante pull requests con la revisión de otro integrante y el CI en verde, y pasaron a `main` con pull requests de `dev` a `main`. Pull requests: https://github.com/proyectos-miso/proyecto-final-miso/pulls?q=is%3Apr. Commits: https://github.com/proyectos-miso/proyecto-final-miso/commits/dev/
 
-- **Flujo de trabajo y estrategia de versionamiento:** [GitFlow](https://github.com/proyectos-miso/proyecto-final-miso/wiki/GitFlow) y gráfica de red: https://github.com/proyectos-miso/proyecto-final-miso/network. Proceso de integración y despliegue: [Pipeline CI/CD](https://github.com/proyectos-miso/proyecto-final-miso/wiki/Pipeline-CI-CD). Versión del cierre del Sprint 3: _pendiente, release_
+- **Flujo de trabajo y estrategia de versionamiento:** [GitFlow](https://github.com/proyectos-miso/proyecto-final-miso/wiki/GitFlow) y gráfica de red: https://github.com/proyectos-miso/proyecto-final-miso/network. Proceso de integración y despliegue: [Pipeline CI/CD](https://github.com/proyectos-miso/proyecto-final-miso/wiki/Pipeline-CI-CD). Versión del cierre del Sprint 3: [v0.4.0](https://github.com/proyectos-miso/proyecto-final-miso/releases/tag/v0.4.0)
 
 - **Ejecución de pruebas:** cada ejecución del CI publica el resumen de pruebas de backend, web y móvil y guarda sus reportes JUnit; el despliegue a AWS termina con una prueba de humo en producción. En la ejecución del 20 de noviembre en `dev` pasaron 793 pruebas del backend, 222 del portal web y 644 de la app, sin fallos: https://github.com/proyectos-miso/proyecto-final-miso/actions/runs/44810693834
 
