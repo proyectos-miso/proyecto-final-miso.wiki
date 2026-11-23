@@ -71,7 +71,7 @@ Documentación del producto: [Documentación técnica](https://github.com/proyec
   ![Tablero del proyecto](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/sprint3/tablero-sprint3.png)
 
 
-- **Video con evidencias incluida la funcionalidad:** _(enlace)_
+- **Video con evidencias incluida la funcionalidad:** https://voicethread.com/myvoice/thread/34796015
 
 ### Sprint 3 · Semana 6
 
