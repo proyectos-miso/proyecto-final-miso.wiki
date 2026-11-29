@@ -40,7 +40,7 @@ Documentación del producto: [Documentación técnica](https://github.com/proyec
 
   ![Release burndown](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/semana8/release-burndown.png)
 
-- **Sustentación del producto y video con evidencias del proceso y el producto final desarrollado:** _(enlace)_
+- **Sustentación del producto y video con evidencias del proceso y el producto final desarrollado:** [https://voicethread.com/myvoice/thread/34861942/199126058](https://voicethread.com/myvoice/thread/34861942/199126058)
 
 - **Documentación y entregables finales:**
   - Documentación técnica: https://github.com/proyectos-miso/proyecto-final-miso/wiki/Documentacion-Tecnica
