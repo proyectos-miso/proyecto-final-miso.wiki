@@ -14,8 +14,6 @@ Documentación del producto: [Documentación técnica](https://github.com/proyec
 
 ### Cierre del proyecto · Semana 8 (sustentación y entrega final)
 
-- **Sustentación del producto:** _(enlace)_
-
 - **Cierre del tablero del proyecto:** los tres sprints quedaron cerrados con todas sus historias y tareas terminadas: 28 historias de usuario, 63 puntos y valor 100 (Sprint 1: 11 historias y 24 puntos; Sprint 2: 11 historias y 25 puntos; Sprint 3: 6 historias y 14 puntos). No quedan issues abiertos en el repositorio. Tablero: https://github.com/users/oscarsaraza/projects/5
 
   Las 28 historias en Done, con sus tareas al 100 %:
@@ -42,7 +40,7 @@ Documentación del producto: [Documentación técnica](https://github.com/proyec
 
   ![Release burndown](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/semana8/release-burndown.png)
 
-- **Video con evidencias del proceso y el producto final desarrollado:** _(enlace)_
+- **Sustentación del producto y video con evidencias del proceso y el producto final desarrollado:** _(enlace)_
 
 - **Documentación y entregables finales:**
   - Documentación técnica: https://github.com/proyectos-miso/proyecto-final-miso/wiki/Documentacion-Tecnica
