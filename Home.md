@@ -12,6 +12,46 @@ Proceso de integración y despliegue continuos: [Pipeline CI/CD](https://github.
 
 Documentación del producto: [Documentación técnica](https://github.com/proyectos-miso/proyecto-final-miso/wiki/Documentacion-Tecnica) · [Manual de usuario](https://github.com/proyectos-miso/proyecto-final-miso/wiki/Manual-de-Usuario)
 
+### Cierre del proyecto · Semana 8 (sustentación y entrega final)
+
+- **Sustentación del producto:** _(enlace)_
+
+- **Cierre del tablero del proyecto:** los tres sprints quedaron cerrados con todas sus historias y tareas terminadas: 28 historias de usuario, 63 puntos y valor 100 (Sprint 1: 11 historias y 24 puntos; Sprint 2: 11 historias y 25 puntos; Sprint 3: 6 historias y 14 puntos). No quedan issues abiertos en el repositorio. Tablero: https://github.com/users/oscarsaraza/projects/5
+
+  Las 28 historias en Done, con sus tareas al 100 %:
+
+  ![Historias del proyecto terminadas](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/semana8/tablero-historias-terminadas.png)
+
+  Roadmap del proyecto:
+
+  ![Roadmap de los tres sprints](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/semana8/roadmap-sprints.png)
+
+  Velocidad del equipo por sprint:
+
+  ![Velocity chart final](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/semana8/velocity-final.png)
+
+  Valor entregado por sprint:
+
+  ![Value chart final](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/semana8/value-final.png)
+
+  Burndown del último sprint:
+
+  ![Burndown del Sprint 3](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/semana8/burndown-sprint3.png)
+
+  Release burndown del proyecto:
+
+  ![Release burndown](https://raw.githubusercontent.com/wiki/proyectos-miso/proyecto-final-miso/entregas/semana8/release-burndown.png)
+
+- **Video con evidencias del proceso y el producto final desarrollado:** _(enlace)_
+
+- **Documentación y entregables finales:**
+  - Documentación técnica: https://github.com/proyectos-miso/proyecto-final-miso/wiki/Documentacion-Tecnica
+  - Manual de usuario: https://github.com/proyectos-miso/proyecto-final-miso/wiki/Manual-de-Usuario
+  - Proceso de integración y despliegue continuos: https://github.com/proyectos-miso/proyecto-final-miso/wiki/Pipeline-CI-CD
+  - Flujo de trabajo y versionamiento: https://github.com/proyectos-miso/proyecto-final-miso/wiki/GitFlow
+  - Retrospectivas: [Sprint 1](https://github.com/proyectos-miso/proyecto-final-miso/wiki/Retrospectiva-Sprint-1), [Sprint 2](https://github.com/proyectos-miso/proyecto-final-miso/wiki#sprint-2--semana-4-cierre-del-sprint) y [Sprint 3](https://github.com/proyectos-miso/proyecto-final-miso/wiki/Retrospectiva-Sprint-3)
+  - Versión final: https://github.com/proyectos-miso/proyecto-final-miso/releases/tag/v0.4.0
+
 ### Sprint 3 · Semana 7 (cierre del sprint y entrega final)
 
 #### Evidencias de avance DevOps
